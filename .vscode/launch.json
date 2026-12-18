@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch LruTtlCache (F5)",
+      "type": "dotnet",
+      "request": "launch",
+      "program": "${workspaceFolder}/bin/Debug/net10.0/LruTtlCache.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "build",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Launch with smoke-input.txt piped",
+      "type": "dotnet",
+      "request": "launch",
+      "program": "${workspaceFolder}/bin/Debug/net10.0/LruTtlCache.dll",
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "build",
+      "console": "integratedTerminal",
+      "pipeProgram": "cmd.exe",
+      "pipeArgs": ["/c", "type smoke-input.txt"]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+set a 1
+set b 2 10
+set c 3
+stats
+get a
+get z
+set d 4
+set e 5
+set f 6
+set g 7
+set h 8
+set i 9
+set j 10
+stats
+cleanup
+quit
